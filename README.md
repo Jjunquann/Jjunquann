@@ -28,7 +28,7 @@ Save my contact from my digital business card.
 
 A sakura tree grown from my public contributions: one blossom cloud per season, oldest in the middle, newest on the outside. Refreshed nightly.
 
-<img src="./assets/garden/garden-dark.svg?v=a3a24ab9" alt="Commit tree" width="100%">
+<img src="./assets/garden/garden-dark.svg?v=86240a66" alt="Commit tree" width="100%">
 
 ## Stats
 
